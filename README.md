@@ -21,11 +21,11 @@ This Java program simulates an ATM that allows users to:
 - Console-based user interface
 - Loop for continuous user interaction until exit
 
-### 🔹 File: `https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip`
+### 🔹 File: `https://code-iddih.github.io`
 ### 🚀 Usage:
 Compile and run the program:
 ```bash
-javac https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
+javac https://code-iddih.github.io
 java ATMSystem
 ```
 Example Interaction:
@@ -50,11 +50,11 @@ This program finds the **longest palindromic substring** within a given string.
 - Uses an efficient algorithm to find the longest palindrome
 - Returns the longest palindromic substring
 
-### 🔹 File: `https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip`
+### 🔹 File: `https://code-iddih.github.io`
 ### 🚀 Usage:
 Compile and run the program:
 ```bash
-javac https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
+javac https://code-iddih.github.io
 java LongestPalindrome
 ```
 Example:
@@ -68,9 +68,9 @@ Output: "bab" or "aba"
 ## 📂 Repository Structure:
 ```
 📦 Java-Tests
- ┣ 📜 https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
- ┣ 📜 https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
- ┗ 📜 https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
+ ┣ 📜 https://code-iddih.github.io
+ ┣ 📜 https://code-iddih.github.io
+ ┗ 📜 https://code-iddih.github.io
 ```
 
 ---
@@ -82,7 +82,7 @@ Output: "bab" or "aba"
 ## 📌 How to Clone and Run
 1. Clone this repository:  
    ```bash
-   git clone https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
+   git clone https://code-iddih.github.io
    ```
 2. Navigate into the folder:
    ```bash
@@ -90,11 +90,11 @@ Output: "bab" or "aba"
    ```
 3. Compile and run the Java files:
    ```bash
-   javac https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
+   javac https://code-iddih.github.io
    java ATMSystem
    ```
    ```bash
-   javac https://github.com/code-iddih/java_test_solutions/raw/refs/heads/master/overreliant/java_solutions_test_cocksureness.zip
+   javac https://code-iddih.github.io
    java LongestPalindrome
    ```
 
